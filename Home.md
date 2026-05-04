@@ -4,4 +4,4 @@ About Google-Digital-Marketing-Program wiki!
 
 # [生成式AI領導者課程](https://github.com/Lin610313/Google-Digital-Marketing-Program/wiki/2%E7%94%9F%E6%88%90%E5%BC%8FAI%E9%A0%98%E5%B0%8E%E8%80%85%E8%AA%B2%E7%A8%8B)
 
-# [AI Boost Bites for Marketing]()
+# [AI Boost Bites for Marketing](https://github.com/Lin610313/Google-Digital-Marketing-Program/wiki/3AI-Boost-Bites-for-Marketing)
